@@ -1,17 +1,27 @@
-# flutter_application_1
+# Заметки
 
-A new Flutter project.
+- все команды использовать из консоли flutter run
+- использовать сниппеты для ускорения написания кода
+- чтобы лишний раз не запускать эмулятор, можно запустить десктоп и откорректировать размеры окна
+- вопрос надо ли сначала изучить dart?
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
+- когнитивная нагрузка: как в JC
 
-A few resources to get you started if this is your first Flutter project:
+- fstless
+- fstfull
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Расширения VsCode:
+
+- Flutter
+- Flutter Snippets
+- Dart
+- Material Icons Theme
+
+
+- pubspec.yaml - файл конфигурации
+- использовать горячие клавиши на лампочку 
+
+- есть reload - Ctrl + R
+- restart - Shift + R
